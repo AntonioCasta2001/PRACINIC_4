@@ -1,0 +1,13 @@
+import { DataTypes, Sequelize } from "sequelize";
+import sequelize from "../database/connection.js";
+export const Products = sequelize.define('Products', {
+    id: {
+        type: DataTypes.INTEGER,
+        primaryKey: true,
+        autoIncrement: true
+    },
+    name: { type: DataTypes.STRING, allowNull: false },
+    description: { type: DataTypes.STRING, allowNull: false },
+    status: { type: DataTypes.INTEGER, allowNull: false },
+});
+//# sourceMappingURL=products.js.map
