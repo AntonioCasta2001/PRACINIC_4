@@ -21,6 +21,6 @@ export const registerproduct = (req, res) => __awaiter(void 0, void 0, void 0, f
 });
 export const getProducts = (req, res) => __awaiter(void 0, void 0, void 0, function* () {
     const listProducts = yield Products.findAll();
-    res.json(listProducts);
+    res.json({ listProducts });
 });
 //# sourceMappingURL=product.js.map

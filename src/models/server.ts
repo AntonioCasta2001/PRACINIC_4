@@ -4,7 +4,7 @@ import Rproduct from '../routes/product.js';
 import RUser from '../routes/users.js';
 import { User } from './user.js';
 import { Products } from './products.js';
-
+import cors from 'cors'
 
 class Server{
     private app: Application;
@@ -30,7 +30,7 @@ class Server{
         this.app.use(Rproduct);
     }
     midlewares(){
-        this.app.use(express.json());
+        this.app.use(cors());
     }
     async DBconet(){
         try{

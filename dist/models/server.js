@@ -13,6 +13,7 @@ import Rproduct from '../routes/product.js';
 import RUser from '../routes/users.js';
 import { User } from './user.js';
 import { Products } from './products.js';
+import cors from 'cors';
 class Server {
     constructor() {
         this.app = express();
@@ -32,7 +33,7 @@ class Server {
         this.app.use(Rproduct);
     }
     midlewares() {
-        this.app.use(express.json());
+        this.app.use(cors());
     }
     DBconet() {
         return __awaiter(this, void 0, void 0, function* () {
